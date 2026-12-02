@@ -2,8 +2,6 @@
 
 ## Overview
 
-Developed a personalized movie recommendation engine using Natural Language Processing (NLP), machine learning, semantic word embeddings, and Large Language Models (LLMs).
-
 The project analyzes thousands of movie reviews to identify relationships between language, sentiment, and movie attributes. It compares four recommendation approaches and introduces an LLM-powered personalization framework that interprets natural-language requests, extracts positive and negative preferences, and ranks movies based on semantic relevance and review sentiment.
 
 Unlike traditional recommendation systems that rely primarily on ratings or genres, this approach uses the actual language of customer reviews to identify movies that match individual preferences.
